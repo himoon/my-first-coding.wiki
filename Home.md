@@ -10,12 +10,12 @@
 
 ## 오탈자 수정 사항
 
-  1. `p.112` 상단 (1줄) 그림
+1. `p.112` 상단 (1줄) 그림
 
      - `수정전` (1줄) m**a**ssage = "Hello, World!"
      - `수정후` (1줄) m**e**ssage = "Hello, World!"
 
-  2. `p.267` 눈코딩 함수 정의
+2. `p.267` 눈코딩 함수 정의
 
      - `수정전`
 
@@ -31,7 +31,7 @@
            return "커피 장인"
        ```
 
-  3. `p.310` 3번 문제 답안
+3. `p.310` 3번 문제 답안
 
      - `수정전`
      - <img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/errata_p310_3_before.png" width="400" alt="p.310 3번 문제 수정전">
