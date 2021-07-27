@@ -12,7 +12,8 @@
 
 <img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/new_replit.png" width="800" alt="replit 파이썬 개발 환경 화면">
 
-> 그림 - 새로운 replit 파이썬 개발 환경 화면 &nbsp;
+> 그림 - 새로운 replit 파이썬 개발 환경 화면
+
 > 위 주소를 직접 입력하는 것이 불편하실 경우 **[replit](https://replit.com) 웹사이트 화면 하단**에 보시면 **languages 메뉴**가 있습니다. 이 메뉴는 [replit](https://replit.com)에서 제공하는 여러 가지 개발 환경을 나열하고 있는데, 여기서 **Python을 선택**하시면 파이썬 개발 환경에 접속할 수 있습니다.  
 
 
