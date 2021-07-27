@@ -10,11 +10,11 @@
 * https://repl.it/languages/python3
 * **위 주소에 직접 접속하면 로그인을 하지 않아도 실습이 가능**합니다(책 47 페이지 참고). 해당 주소에 접속 후 아래 그림과 같은 화면이 등장하면, 왼쪽에 예제 코드를 작성하고 가운데 `[Run ▶︎]` 버튼을 클릭하면 예제 코드를 실행할 수 있습니다.
 
-    * <img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/new_replit.png" width="800" alt="replit 파이썬 개발 환경 화면">
+* <img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/new_replit.png" width="800" alt="replit 파이썬 개발 환경 화면">
 
-        > 그림 - 새로운 replit 파이썬 개발 환경 화면
+    > 그림 - 새로운 replit 파이썬 개발 환경 화면
 
-        > 위 주소를 직접 입력하는 것이 불편하실 경우 **[replit](https://replit.com) 웹사이트 화면 하단**에 보시면 **`languages` 메뉴**가 있습니다. 이 메뉴는 [replit](https://replit.com)에서 제공하는 여러 가지 개발 환경을 나열하고 있는데, 여기서 **Python을 선택**하시면 파이썬 개발 환경에 접속할 수 있습니다.  
+    > 위 주소를 직접 입력하는 것이 불편하실 경우 **[replit](https://replit.com) 웹사이트 화면 하단**에 보시면 **`languages` 메뉴**가 있습니다. 이 메뉴는 [replit](https://replit.com)에서 제공하는 여러 가지 개발 환경을 나열하고 있는데, 여기서 **Python을 선택**하시면 파이썬 개발 환경에 접속할 수 있습니다.  
 
 
 &nbsp;
