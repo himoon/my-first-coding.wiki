@@ -33,14 +33,6 @@
 
 &nbsp;
 ## 변화 3
-[replit](https://replit.com) 웹사이트 주소가 `https://repl.it` 에서 `https://replit.com` 으로 변경되었습니다.
-
-### 해결책
-[replit](https://replit.com) 웹사이트 주소가 변경되었더라도 **책에 제시된 인터넷 주소는 여전히 문제없이 사용할 수 있습니다**. [replit](https://replit.com) 에서 자동으로 `repl.it`를 `replit.com`으로 바꿔주기 때문이죠.
-
-
-&nbsp;
-## 변화 4 
 [replit](https://replit.com) 웹사이트에 로그인 후 파이썬 개발 환경을 만들고 파이썬 코드를 작성하는 방법을 알아보겠습니다.
 
 1. **`[+ New repl]` 버튼 클릭**
@@ -65,3 +57,11 @@
     * <img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/new_replit_step3.png" width="800" alt="로그인 후 replit 파이썬 개발 환경">
 
         > 다시 말씀드리지만, [replit](https://replit.com) 회원가입 및 로그인을 하지 않아도 실습에 아무런 문제가 없습니다. 온라인에 등록한 예제 코드를 활용하시거나, 회원가입 및 로그인 후 예제 코드를 업로드하시거나, 여러분이 편하신 방법을 사용하시면 됩니다.
+
+
+&nbsp;
+## 변화 4
+[replit](https://replit.com) 웹사이트 주소가 `https://repl.it` 에서 `https://replit.com` 으로 변경되었습니다.
+
+### 해결책
+[replit](https://replit.com) 웹사이트 주소가 변경되었더라도 **책에 제시된 인터넷 주소는 여전히 문제없이 사용할 수 있습니다**. [replit](https://replit.com) 에서 자동으로 `repl.it`를 `replit.com`으로 바꿔주기 때문이죠.
