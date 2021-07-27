@@ -32,7 +32,7 @@
 
 > 그림 - 챕터 2-1 예제 코드 및 확인문제 코드
 
-> **위 인터넷 주소가 작동하지 않거나, 너무 길어서 입력하기 어렵다면 저자의 깃헙 웹사이트 [https://github.com/himoon/my-first-coding](https://github.com/himoon/my-first-coding) 에 접속해주세요**. 저자의 깃헙에는 위에서 언급한 노트북 파일 주소뿐만 아니라, 각 챕터별 코드를 확인할 수 있고, 오탈자 및 최신 변경된 사항을 확인할 수 있습니다.
+> **저자의 깃헙 웹사이트 [https://github.com/himoon/my-first-coding](https://github.com/himoon/my-first-coding)** 에 접속하면, 위에서 언급한 노트북 파일 뿐만 아니라, 각 챕터별 코드, 오탈자 및 최신 변경된 사항을 확인할 수 있습니다.
 
 
 &nbsp;
