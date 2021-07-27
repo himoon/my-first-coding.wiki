@@ -12,8 +12,6 @@
 
 * <img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/new_replit.png" width="800" alt="replit 파이썬 개발 환경 화면">
 
-    > 그림 - 새로운 replit 파이썬 개발 환경 화면
-
     > 위 주소를 직접 입력하는 것이 불편하실 경우 **[replit](https://replit.com) 웹사이트 화면 하단**에 보시면 **`languages` 메뉴**가 있습니다. 이 메뉴는 [replit](https://replit.com)에서 제공하는 여러 가지 개발 환경을 나열하고 있는데, 여기서 **Python을 선택**하시면 파이썬 개발 환경에 접속할 수 있습니다.  
 
 
@@ -28,11 +26,9 @@
 
 * 위 주소에 접속하면 각 챕터 별로 예제 코드를 정리한 파일(주피터 노트북) 리스트를 볼 수 있습니다. 예를 들어 `ch02-1.ipynb` 파일을 클릭하면 아래 그림과 같이 해당 챕터의 예제 코드 및 확인문제 코드를 확인할 수 있습니다. **예전에는 예제 코드를 직접 [replit](https://replit.com)에 업로드 해야 했는데, 이제는 온라인으로 바로 확인할 수 있으니 더욱 편해진 것이죠!**
 
-<img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/notebook_example.png" width="800" alt="챕터 2-1 예제 코드 및 확인문제 코드">
+* <img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/notebook_example.png" width="800" alt="챕터 2-1 예제 코드 및 확인문제 코드">
 
-> 그림 - 챕터 2-1 예제 코드 및 확인문제 코드
-
-> **저자의 깃헙 웹사이트 [https://github.com/himoon/my-first-coding](https://github.com/himoon/my-first-coding)** 에 접속하면, 위에서 언급한 노트북 파일 뿐만 아니라, 각 챕터별 코드, 오탈자 및 최신 변경된 사항을 확인할 수 있습니다.
+    > **저자의 깃헙 웹사이트 [https://github.com/himoon/my-first-coding](https://github.com/himoon/my-first-coding)** 에 접속하면, 위에서 언급한 노트북 파일 뿐만 아니라, 각 챕터별 코드, 오탈자 및 최신 변경된 사항을 확인할 수 있습니다.
 
 
 &nbsp;
