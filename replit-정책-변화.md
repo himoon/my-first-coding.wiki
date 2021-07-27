@@ -8,7 +8,7 @@
 
 ### 해결책
 * https://repl.it/languages/python3
-* **위 주소에 직접 접속하면 로그인을 하지 않아도 실습이 가능**합니다(책 47 페이지 참고). 해당 주소에 접속 후 아래 그림과 같은 화면이 등장하면, 왼쪽에 예제 코드를 작성하고 가운데 [Run ➡️] 버튼을 클릭하면 예제 코드를 실행할 수 있습니다.
+* **위 주소에 직접 접속하면 로그인을 하지 않아도 실습이 가능**합니다(책 47 페이지 참고). 해당 주소에 접속 후 아래 그림과 같은 화면이 등장하면, 왼쪽에 예제 코드를 작성하고 가운데 `[Run ▶︎]` 버튼을 클릭하면 예제 코드를 실행할 수 있습니다.
 
 <img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/new_replit.png" width="800" alt="replit 파이썬 개발 환경 화면">
 
@@ -63,7 +63,7 @@
 > 프로그래밍 언어 목록 오른쪽에 보이는 것은 파이썬 개발 환경에 별도의 이름을 부여한 것인데, 그림처럼 아무것이나 입력해도 상관없습니다.  
 
 
-3. **프로그램 코드를 작성 후 `[Run➡️]` 버튼을 클릭**
+3. **프로그램 코드를 작성 후 `[Run ▶︎]` 버튼을 클릭**
     * 아래 그림과 같이 온라인 파이썬 개발 환경이 생성되었습니다. 이제부터는 책 49~53 페이지 내용과 동일하게 [replit](https://replit.com) 서비스를 활용하여 실습할 수 있습니다.
 
 <img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/new_replit_step3.png" width="800" alt="로그인 후 replit 파이썬 개발 환경">
