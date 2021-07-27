@@ -14,12 +14,12 @@
 
 > 그림 - 새로운 replit 파이썬 개발 환경 화면
 
-> 위 주소를 직접 입력하는 것이 불편하실 경우 **[replit](https://replit.com) 웹사이트 화면 하단**에 보시면 **languages 메뉴**가 있습니다. 이 메뉴는 [replit](https://replit.com)에서 제공하는 여러 가지 개발 환경을 나열하고 있는데, 여기서 **Python을 선택**하시면 파이썬 개발 환경에 접속할 수 있습니다.  
+> 위 주소를 직접 입력하는 것이 불편하실 경우 **[replit](https://replit.com) 웹사이트 화면 하단**에 보시면 `languages` 메뉴가 있습니다. 이 메뉴는 [replit](https://replit.com)에서 제공하는 여러 가지 개발 환경을 나열하고 있는데, 여기서 **Python을 선택**하시면 파이썬 개발 환경에 접속할 수 있습니다.  
 
 
 &nbsp;
 ## 변화 2
-책 52, 53페이지는 **예제 코드를 replit에 업로드 해서 실습**하는 내용을 다루고 있는데, 예전에는 로그인을 하지 않아도 업로드 기능을 사용할 수 있었지만, 이제부터는 **로그인을 요구**하고 있습니다.
+책 52, 53페이지는 **예제 코드를 [replit](https://replit.com)에 업로드 해서 실습**하는 내용을 다루고 있는데, 예전에는 로그인을 하지 않아도 업로드 기능을 사용할 수 있었지만, 이제부터는 **로그인을 요구**하고 있습니다.
 
 ### 해결책
 * **온라인에 예제 코드를 등록**하여 쉽게 찾아서 복사할 수 있도록 하였습니다. 이로 인해 [replit](https://replit.com) 업로드 기능을 사용하지 않아도 예제 코드를 쉽게 복사하여 사용할 수 있게 됐어요.
@@ -47,16 +47,16 @@
 ## 변화 4 
 [replit](https://replit.com) 웹사이트에 로그인 후 파이썬 개발 환경을 만들고 파이썬 코드를 작성하는 방법을 알아보겠습니다.
 
-1. **[+ New repl] 버튼 클릭**
-    * replit에 로그인 후, 아래 그림과 같은 화면에서 왼쪽 상단의 [+ New repl] 버튼을 클릭합니다. 
+1. **`[+ New repl]` 버튼 클릭**
+    * [replit](https://replit.com)에 로그인 후, 아래 그림과 같은 화면에서 왼쪽 상단의 `[+ New repl]` 버튼을 클릭합니다. 
 
 <img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/new_replit_step1.png" width="800" alt="replit 로그인 후 왼쪽 상단의 [+ New repl] 버튼을 클릭">
 
 > 위 그림에서 [Upgrade] 버튼을 클릭하면 유료 서비스를 사용할 수 있지만, 대부분의 경우 무료 서비스로 충분히 코딩할 수 있습니다.  
 
 
-2. **프로그래밍 언어에서 파이썬(Python)을 선택 후 [Create repl] 버튼 클릭**
-    * 아래 그림과 같이 프로그래밍 언어를 선택하는 화면에서 파이썬(Python)을 선택하신 후, [Create repl] 버튼을 클릭하세요.
+2. **프로그래밍 언어에서 파이썬(Python)을 선택 후 `[Create repl]` 버튼 클릭**
+    * 아래 그림과 같이 프로그래밍 언어를 선택하는 화면에서 파이썬(Python)을 선택하신 후, `[Create repl]` 버튼을 클릭하세요.
 
 <img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/new_replit_step2.png" width="800" alt="프로그래밍 언어 목록에서 파이썬을 선택한 후, [Create repl] 버튼을 클릭">
 
