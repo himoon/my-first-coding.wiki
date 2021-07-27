@@ -4,7 +4,7 @@
 
 &nbsp;
 ## 변화 1
-[replit](https://replit.com) 웹사이트에서 **[<> Start coding] 버튼을 누르면 로그인 화면이 등장**합니다. 예전에는 회원가입 및 로그인을 하지 않아도 실습이 가능했지만, 이제는 **로그인을  요구**하는 것이죠.
+[replit](https://replit.com) 웹사이트에서 `[<> Start coding]` **버튼을 누르면 로그인 화면이 등장**합니다. 예전에는 회원가입 및 로그인을 하지 않아도 실습이 가능했지만, 이제는 **로그인을  요구**하는 것이죠.
 
 ### 해결책
 * https://repl.it/languages/python3
