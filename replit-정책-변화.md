@@ -50,17 +50,17 @@
 1. **`[+ New repl]` 버튼 클릭**
     * [replit](https://replit.com)에 로그인 후, 아래 그림과 같은 화면에서 왼쪽 상단의 `[+ New repl]` 버튼을 클릭합니다. 
 
-<img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/new_replit_step1.png" width="800" alt="replit 로그인 후 왼쪽 상단의 [+ New repl] 버튼을 클릭">
+    * <img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/new_replit_step1.png" width="800" alt="replit 로그인 후 왼쪽 상단의 [+ New repl] 버튼을 클릭">
 
-> 위 그림에서 [Upgrade] 버튼을 클릭하면 유료 서비스를 사용할 수 있지만, 대부분의 경우 무료 서비스로 충분히 코딩할 수 있습니다.  
+        > 위 그림에서 `[Upgrade]` 버튼을 클릭하면 유료 서비스를 사용할 수 있지만, 대부분의 경우 무료 서비스로 충분히 코딩할 수 있습니다.  
 
 
 2. **프로그래밍 언어에서 파이썬(Python)을 선택 후 `[Create repl]` 버튼 클릭**
     * 아래 그림과 같이 프로그래밍 언어를 선택하는 화면에서 파이썬(Python)을 선택하신 후, `[Create repl]` 버튼을 클릭하세요.
 
-<img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/new_replit_step2.png" width="800" alt="프로그래밍 언어 목록에서 파이썬을 선택한 후, [Create repl] 버튼을 클릭">
+    * <img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/new_replit_step2.png" width="800" alt="프로그래밍 언어 목록에서 파이썬을 선택한 후, [Create repl] 버튼을 클릭">
 
-> 프로그래밍 언어 목록 오른쪽에 보이는 것은 파이썬 개발 환경에 별도의 이름을 부여한 것인데, 그림처럼 아무것이나 입력해도 상관없습니다.  
+        > 프로그래밍 언어 목록 오른쪽에 보이는 것은 파이썬 개발 환경에 별도의 이름을 부여한 것인데, 그림처럼 아무것이나 입력해도 상관없습니다.  
 
 
 3. **프로그램 코드를 작성 후 `[Run ▶︎]` 버튼을 클릭**
