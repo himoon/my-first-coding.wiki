@@ -24,12 +24,13 @@
 ### 해결책
 * **온라인에 예제 코드를 등록**하여 쉽게 찾아서 복사할 수 있도록 하였습니다. 이로 인해 [replit](https://replit.com) 업로드 기능을 사용하지 않아도 예제 코드를 쉽게 복사하여 사용할 수 있게 됐어요.
 
-* https://nbviewer.jupyter.org/github/himoon/my-first-coding/tree/main/notebook/
+* https://github.com/himoon/my-first-coding/tree/main/notebook/
 
 * 위 주소에 접속하면 각 챕터 별로 예제 코드를 정리한 파일(주피터 노트북) 리스트를 볼 수 있습니다. 예를 들어 `ch02-1.ipynb` 파일을 클릭하면 아래 그림과 같이 해당 챕터의 예제 코드 및 확인문제 코드를 확인할 수 있습니다. **예전에는 예제 코드를 직접 [replit](https://replit.com)에 업로드 해야 했는데, 이제는 온라인으로 바로 확인할 수 있으니 더욱 편해진 것이죠!**
 
-![](Screenshot%202021-07-19%20at%2015.33.47.png)
-<그림 - 챕터 2-1 예제 코드 및 확인문제 코드>
+<img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/notebook_example.png" width="800" alt="챕터 2-1 예제 코드 및 확인문제 코드">
+
+> 그림 - 챕터 2-1 예제 코드 및 확인문제 코드
 
 > **위 인터넷 주소가 작동하지 않거나, 너무 길어서 입력하기 어렵다면 저자의 깃헙 웹사이트 [https://github.com/himoon/my-first-coding](https://github.com/himoon/my-first-coding) 에 접속해주세요**. 저자의 깃헙에는 위에서 언급한 노트북 파일 주소뿐만 아니라, 각 챕터별 코드를 확인할 수 있고, 오탈자 및 최신 변경된 사항을 확인할 수 있습니다.
 
