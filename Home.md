@@ -8,7 +8,7 @@
 
 - [replit 웹사이트 에서 로그인을 요구하는 경우 해결책](https://github.com/himoon/my-first-coding/wiki/replit-%EC%A0%95%EC%B1%85-%EB%B3%80%ED%99%94)
 
-- 오탈자
+## 오탈자 수정 사항
 
   1. `p.112` 상단 (1줄) 그림
 
@@ -17,14 +17,14 @@
 
   2. `p.267` 눈코딩 함수 정의
 
-     - (수정전)
+     - `수정전`
 
        ```python
        def get_shop_name():
            print("커피 장인")
        ```
 
-     - (수정후)
+     - `수정후`
 
        ```python
        def get_shop_name():
@@ -33,7 +33,7 @@
 
   3. `p.310` 3번 문제 답안
 
-     - (수정전)
-     - <img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/errata_p310_3_before.png" width="400" alt="p.310 3번 문제 수정전" align="top">
-     - (수정후)
-     - <img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/errata_p310_3_after.png" width="400" alt="p.310 3번 문제 수정후" align="top">
+     - `수정전`
+     - <img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/errata_p310_3_before.png" width="400" alt="p.310 3번 문제 수정전">
+     - `수정후`
+     - <img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/errata_p310_3_after.png" width="400" alt="p.310 3번 문제 수정후">
