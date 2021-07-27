@@ -4,7 +4,7 @@
 
 &nbsp;
 ## 변화 1
-[replit](https://replit.com) 웹사이트에서 `[<> Start coding]` **버튼을 누르면 로그인 화면이 등장**합니다. 예전에는 회원가입 및 로그인을 하지 않아도 실습이 가능했지만, 이제는 **로그인을  요구**하는 것이죠.
+[replit](https://replit.com) 웹사이트에서 **`[<> Start coding]` 버튼을 누르면 로그인 화면이 등장**합니다. 예전에는 회원가입 및 로그인을 하지 않아도 실습이 가능했지만, 이제는 **로그인을  요구**하는 것이죠.
 
 ### 해결책
 * https://repl.it/languages/python3
@@ -14,7 +14,7 @@
 
 > 그림 - 새로운 replit 파이썬 개발 환경 화면
 
-> 위 주소를 직접 입력하는 것이 불편하실 경우 **[replit](https://replit.com) 웹사이트 화면 하단**에 보시면 `languages` 메뉴가 있습니다. 이 메뉴는 [replit](https://replit.com)에서 제공하는 여러 가지 개발 환경을 나열하고 있는데, 여기서 **Python을 선택**하시면 파이썬 개발 환경에 접속할 수 있습니다.  
+> 위 주소를 직접 입력하는 것이 불편하실 경우 **[replit](https://replit.com) 웹사이트 화면 하단**에 보시면 **`languages` 메뉴**가 있습니다. 이 메뉴는 [replit](https://replit.com)에서 제공하는 여러 가지 개발 환경을 나열하고 있는데, 여기서 **Python을 선택**하시면 파이썬 개발 환경에 접속할 수 있습니다.  
 
 
 &nbsp;
@@ -63,7 +63,7 @@
 > 프로그래밍 언어 목록 오른쪽에 보이는 것은 파이썬 개발 환경에 별도의 이름을 부여한 것인데, 그림처럼 아무것이나 입력해도 상관없습니다.  
 
 
-3. **프로그램 코드를 작성 후 [Run➡️] 버튼을 클릭**
+3. **프로그램 코드를 작성 후 `[Run➡️]` 버튼을 클릭**
     * 아래 그림과 같이 온라인 파이썬 개발 환경이 생성되었습니다. 이제부터는 책 49~53 페이지 내용과 동일하게 [replit](https://replit.com) 서비스를 활용하여 실습할 수 있습니다.
 
 <img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/new_replit_step3.png" width="800" alt="로그인 후 replit 파이썬 개발 환경">
