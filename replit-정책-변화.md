@@ -68,4 +68,4 @@
 
     * <img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/new_replit_step3.png" width="800" alt="로그인 후 replit 파이썬 개발 환경">
 
-    > 다시 말씀드리지만, [replit](https://replit.com) 회원가입 및 로그인을 하지 않아도 실습에 아무런 문제가 없습니다. 온라인에 등록한 예제 코드를 활용하시거나, 회원가입 및 로그인 후 예제 코드를 업로드하시거나, 여러분이 편하신 방법을 사용하시면 됩니다.
+        > 다시 말씀드리지만, [replit](https://replit.com) 회원가입 및 로그인을 하지 않아도 실습에 아무런 문제가 없습니다. 온라인에 등록한 예제 코드를 활용하시거나, 회원가입 및 로그인 후 예제 코드를 업로드하시거나, 여러분이 편하신 방법을 사용하시면 됩니다.
