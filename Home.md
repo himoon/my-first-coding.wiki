@@ -12,28 +12,38 @@
 
 1. `p.112` 상단 (1줄) 그림
 
-     - `수정전` (1줄) m**a**ssage = "Hello, World!"
-     - `수정후` (1줄) m**e**ssage = "Hello, World!"
+   - `수정전` (1줄) m**a**ssage = "Hello, World!"
+   - `수정후` (1줄) m**e**ssage = "Hello, World!"
 
 2. `p.267` 눈코딩 함수 정의
 
-     - `수정전`
+   - `수정전`
 
-       ```python
-       def get_shop_name():
-           print("커피 장인")
-       ```
+     ```python
+     def get_shop_name():
+         print("커피 장인")
+     ```
 
-     - `수정후`
+   - `수정후`
 
-       ```python
-       def get_shop_name():
-           return "커피 장인"
-       ```
+     ```python
+     def get_shop_name():
+         return "커피 장인"
+     ```
 
 3. `p.310` 3번 문제 답안
 
-     - `수정전`
-     - <img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/errata_p310_3_before.png" width="400" alt="p.310 3번 문제 수정전">
-     - `수정후`
-     - <img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/errata_p310_3_after.png" width="400" alt="p.310 3번 문제 수정후">
+   - `수정전`
+   - <img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/errata_p310_3_before.png" width="400" alt="p.310 3번 문제 수정전" align="top">
+   - `수정후`
+   - <img src="https://raw.githubusercontent.com/himoon/my-first-coding/main/images/errata_p310_3_after.png" width="400" alt="p.310 3번 문제 수정후" align="top">
+
+> 위 오탈자는 모두 2쇄에 반영 되었습니다.
+
+## 판매처
+
+- [yes24](http://www.yes24.com/Product/Goods/90617738)
+- [교보문고](http://www.kyobobook.co.kr/product/detailViewKor.laf?ejkGb=KOR&mallGb=KOR&barcode=9791162243039&orderClick=LEa&Kc=)
+- [알라딘](http://aladin.kr/p/PN2mQ)
+- [인터파크](http://mbook.interpark.com/shop/product/detail?prdNo=333511573)
+- [한빛미디어](https://www.hanbit.co.kr/store/books/look.php?p_code=B9609283195)
